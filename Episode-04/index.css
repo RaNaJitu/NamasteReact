@@ -1,0 +1,53 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+}
+
+.logo {
+  /* height: 200px; */
+  width: 100px;
+}
+.nev-items {
+  padding: 0px 20px;
+  /* margin-right: 12px; */
+}
+.nav-items > ul {
+  font-size: 20px;
+  display: flex;
+  list-style-type: none;
+}
+.nav-items > ul > li {
+  font-size: 24px;
+  padding: 10px;
+  margin: 10px;
+}
+.nav-items > ul:hover {
+  color: orange;
+}
+.res-conatiner {
+  display: flex;
+  flex-wrap: wrap;
+  /* justify-content: center; */
+}
+.restaurant-card {
+  /* height: 300px; */
+  width: 200px ;
+  border: 1px solid black;
+  padding: 20px;
+  margin: 10px;
+}
+.restaurant-card:hover{
+  border: 1px solid black;
+  cursor: pointer;
+  box-shadow: inset 0 0 10px #000000;
+}
+.search{
+  margin: 20px;
+  padding: 10px;
+}
+.res-img{
+  height: 150px;
+  width: 100%;
+  /* padding: 10px; */
+}
